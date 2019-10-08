@@ -24,7 +24,8 @@
 
 `지니API`는 서비스 비지니스 로직은 다양한 언어로 제작 및 결합 할 수 있습니다.
 
-* [컨트롤러](controller)
+* [PHP](controller)
+* [node](node)
 
 
 
