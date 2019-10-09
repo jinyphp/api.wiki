@@ -15,7 +15,20 @@
 
 * [시작구동](architecture)
 * [endpoint](endpoint)
-* [프록시](proxy)
+
+### 프록시
+지니API는 특화된 API 동작환경을 처리 하기 위해서 확장 프록시를 제공합니다. 확장 프록시는 API의 미들웨어 성격으로 API와 서비스로직을 연결하는 브리지 형태의 Extension 입니다.
+
+Ext 프록시는 API동작을 수행하기 위해서 1개 이상의 프록시를 반드시 등록을 해야 합니다. 다음은 API에 프록시를 추가하는 방법입니다. API 서비스의 인스턴스를 생성후에 프록시 설정과 실행을 체인형태로 호출을 해야 합니다.
+
+```php
+// 기본 api프록시
+$api = new \Core\API\Service($req, $res);
+$api->setProxy()->execute();
+```
+
+* [기본 프록시](proxy)
+* [사용자 프록시](proxy)
 
 
 ## 서비스 로직
